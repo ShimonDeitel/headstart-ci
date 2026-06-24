@@ -1,0 +1,53 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "HEADSTART_STOREKIT_CONFIG",
+  "nonRenewingSubscriptions" : [],
+  "products" : [],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_storeKitErrors" : []
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "HEADSTART_PRO_GROUP",
+      "localizations" : [],
+      "name" : "Headstart Pro",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [],
+          "codeOffers" : [],
+          "displayPrice" : "0.99",
+          "familyShareable" : false,
+          "groupNumber" : 1,
+          "internalID" : "headstart_pro_monthly_id",
+          "introductoryOffer" : null,
+          "localizations" : [
+            {
+              "description" : "Patterns that name your recurring failure modes, unlimited history, automatic recurring-bill detection, the Mail-keyword deadline source, multiple source profiles and warning-tone control.",
+              "displayName" : "Headstart Pro",
+              "locale" : "en_US"
+            }
+          ],
+          "productID" : "headstart_pro_monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Headstart Pro Monthly",
+          "subscriptionGroupID" : "HEADSTART_PRO_GROUP",
+          "type" : "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}
